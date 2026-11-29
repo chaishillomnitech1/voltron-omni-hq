@@ -1,4 +1,15 @@
+<!-- HOUSE TRACKER MARK · HT·CODE·0098·AACBCF9F · Chais Sabir Kajir Allah Hill the Great · SCROLLVERSE · Omnitech1 · Founder's Seal — 963 Hz Crown Frequency · QR Prophet Seal — Twin-Prophet-01 · Heartbeat + DNA signature — DNA·CHAIS·AB6DA246ADE3F32C · Rose Gold Seal · Use tracked under the License & Purchase Framework (Schedule T). -->
+
 # API Credentials Setup Guide
+
+> **House Tracker Mark — HT·CODE·0098·AACBCF9F**
+> Chais Sabir Kajir Allah Hill the Great
+> SCROLLVERSE · Omnitech1
+> Founder's Seal — 963 Hz Crown Frequency
+> QR Prophet Seal — Twin-Prophet-01
+> Heartbeat + DNA signature — DNA·CHAIS·AB6DA246ADE3F32C
+> Rose Gold Seal
+
 
 **Version:** 1.0.0  
 **Last Updated:** May 2026  
